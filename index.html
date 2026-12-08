@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ashwani Kumar Yadav, B.Tech Computer Science student at ABES Engineering College. Explore software projects, experience and coding profiles.">
+<title>Ashwani Kumar Yadav | Software Development Portfolio</title>
+<style>
+:root { color-scheme:dark; --bg:#101518; --panel:#182024; --line:#334146; --ink:#f5f4eb; --muted:#b1c0c2; --accent:#c3f78c; --mono:ui-monospace,Consolas,monospace }
+* { box-sizing:border-box }
+html { scroll-behavior:smooth }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 system-ui,sans-serif }
+a { color:inherit; text-underline-offset:.25em }
+a:hover { color:var(--accent) }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:5px }
+.wrap { width:min(1110px,calc(100% - 48px)); margin:auto }
+.header { border-bottom:1px solid var(--line) }
+.header .wrap,.footer .wrap { display:flex; justify-content:space-between; align-items:center; gap:18px; padding-block:20px; flex-wrap:wrap }
+.brand { font-family:var(--mono); font-weight:bold; text-decoration:none; color:var(--accent) }
+nav { display:flex; flex-wrap:wrap; gap:clamp(12px,3vw,32px); font-size:.88rem }
+nav a { text-decoration:none; color:var(--muted) }
+.hero { padding-block:clamp(58px,10vw,122px) clamp(48px,8vw,90px); display:grid; grid-template-columns:1.55fr .8fr; gap:48px; align-items:center }
+.eyebrow,.meta,.tag { font: .79rem/1.5 var(--mono) }
+.eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.1em }
+h1,h2,h3,p { margin:0 }
+h1 { margin:.16em 0 .3em; font-size:clamp(3rem,8.3vw,7rem); line-height:.92; letter-spacing:-.08em }
+h2 { font-size:clamp(2rem,4vw,3.2rem); line-height:1.1; letter-spacing:-.055em; margin-bottom:24px }
+h3 { line-height:1.2; font-size:1.48rem; letter-spacing:-.025em }
+p { color:var(--muted) }
+.intro { max-width:52ch; font-size:1.08rem }
+.actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:25px }
+.button { padding:10px 17px; border:1px solid var(--line); border-radius:6px; text-decoration:none; font-weight:650 }
+.button.primary { background:var(--accent); border-color:var(--accent); color:#172215 }
+.button.primary:hover { background:#e2ffbf }
+.identity { display:grid; gap:20px; padding:26px; border:1px solid var(--line); border-radius:12px; background:linear-gradient(145deg,#25332d,var(--panel) 70%) }
+.monogram { display:grid; place-items:center; width:66px; aspect-ratio:1; border-radius:12px; border:1px solid #668655; color:var(--accent); font:700 1.55rem var(--mono) }
+.identity strong { display:block; font-size:1.05rem }
+.meta { color:var(--muted) }
+.section { padding-block:42px 55px; border-top:1px solid var(--line) }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+.card { border:1px solid var(--line); background:var(--panel); border-radius:12px; padding:clamp(19px,3.5vw,34px); display:grid; align-content:start; gap:13px }
+.featured { grid-column:1/-1; display:grid; grid-template-columns:1.2fr .8fr; align-items:center; gap:32px }
+.featured h3 { font-size:clamp(2rem,4.5vw,3.5rem) }
+.project-copy { display:grid; gap:13px }
+.tags { display:flex; flex-wrap:wrap; gap:7px; list-style:none; padding:0; margin:0 }
+.tag { border:1px solid var(--line); padding:4px 8px; border-radius:5px; color:var(--muted) }
+.scope { border:1px solid #4e664f; border-radius:9px; background:#141f19; padding:18px }
+.scope ul { list-style:none; padding:0; margin:8px 0 0 }
+.scope li { padding:9px 0; color:#dae6d6; border-top:1px solid #344735 }
+.profiles { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px }
+.profiles a { display:flex; justify-content:space-between; align-items:center; gap:5px; padding:12px 14px; border:1px solid var(--line); border-radius:6px; text-decoration:none }
+.footer { border-top:1px solid var(--line); font-size:.9rem }
+@media(max-width:720px) { .hero,.featured,.grid { grid-template-columns:1fr } .hero,.featured { gap:22px } .profiles { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+@media(max-width:350px) { .profiles { grid-template-columns:1fr } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+</style>
+</head>
+<body>
+<header class="header" id="top"><div class="wrap">
+<a class="brand" href="#top" aria-label="Ashwani Kumar Yadav, home">AKY</a>
+<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#profiles">Profiles</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="name">
+<div>
+<p class="eyebrow">Computer Science &amp; Engineering · Class of 2028</p>
+<h1 id="name">Ashwani Kumar<br>Yadav</h1>
+<p class="intro">I’m a B.Tech student at ABES Engineering College in Ghaziabad. I build web projects, practice data structures and algorithms in C++, and am looking for software development internships.</p>
+<div class="actions"><a class="button primary" href="#projects">Explore my projects</a><a class="button" href="https://github.com/ashwaniyadav46">GitHub ↗</a></div>
+</div>
+<aside class="identity" aria-label="Technical skills">
+<div class="monogram" aria-hidden="true">AY</div>
+<div><strong>Technical skills</strong><p>C++, Python, JavaScript</p><p>HTML, CSS, Git</p></div>
+<p class="meta">Data structures · Algorithms · OOP</p>
+</aside>
+</section>
+<section class="section" id="projects">
+<h2>Selected projects</h2>
+<div class="grid">
+<article class="card"><p class="eyebrow">CodeAlpha internship</p><h3>Simple E-commerce Store</h3><p>A product catalog with a shopping cart, checkout and order history, built with Express and MongoDB.</p><a href="https://github.com/ashwaniyadav46/codealpha_tasks-/tree/main/Task-1-Ecommerce">View store source ↗</a></article>
+<article class="card"><p class="eyebrow">CodeAlpha internship</p><h3>Mini Social Media Platform</h3><p>A social feed with profiles, posts, comments, likes and follows.</p><a href="https://github.com/ashwaniyadav46/codealpha_tasks-/tree/main/Task-2-Social-Media">View platform source ↗</a></article>
+<article class="card featured">
+<div class="project-copy"><p class="eyebrow">Academic team project · November 2026</p>
+<h3>WasteConnect</h3>
+<p>Our team built a civic waste management platform that brings household pickup requests and public waste hazard reports into one application.</p>
+<ul class="tags" aria-label="Project technologies"><li class="tag">React</li><li class="tag">Node.js</li><li class="tag">Express</li><li class="tag">MongoDB Atlas</li></ul>
+</div>
+<div class="scope"><p class="eyebrow">Platform features</p><ul><li>Household pickup requests</li><li>Public waste hazard reporting</li><li>Ward matching and role-based access</li></ul></div>
+</article>
+<article class="card"><h3>Python BMI Calculator</h3><p>A console application that calculates BMI from user-entered measurements and displays the corresponding category.</p><ul class="tags"><li class="tag">Python</li><li class="tag">Command line</li></ul></article>
+<article class="card"><h3>Developer Portfolio</h3><p>This responsive static website brings my projects, credentials and coding profiles together.</p><ul class="tags"><li class="tag">HTML</li><li class="tag">CSS</li></ul></article>
+</div>
+</section>
+<section class="section" id="experience">
+<h2>Experience &amp; credentials</h2>
+<div class="grid">
+<article class="card"><p class="eyebrow">CodeAlpha · Virtual internship</p><h3>Full Stack Development</h3><p class="meta">20 September – 20 October 2026</p><p>Completed the one-month internship program and received a completion certificate and letter of recommendation.</p></article>
+<article class="card"><p class="eyebrow">Cognitive Class · IBM Skills Network course</p><h3>Prompt Engineering for Everyone</h3><p class="meta">Issued 27 October 2026</p><a href="https://courses.cognitiveclass.ai/certificates/cc5e4de4ae714c53a7e72870232fe7dc">Verify credential ↗</a></article>
+</div>
+</section>
+<section class="section" id="profiles"><h2>Find me online</h2>
+<div class="profiles">
+<a href="https://github.com/ashwaniyadav46">GitHub <span aria-hidden="true">↗</span></a>
+<a href="https://www.linkedin.com/in/ashwani-yadavdsa/">LinkedIn <span aria-hidden="true">↗</span></a>
+<a href="https://leetcode.com/u/ashwani_codess/">LeetCode <span aria-hidden="true">↗</span></a>
+<a href="https://codolio.com/profile/ashwani18">Codolio <span aria-hidden="true">↗</span></a>
+<a href="https://www.geeksforgeeks.org/profile/yadavashwtgsa">GeeksforGeeks <span aria-hidden="true">↗</span></a>
+<a href="https://www.hackerrank.com/profile/yadavashwani4651">HackerRank <span aria-hidden="true">↗</span></a>
+</div></section>
+<section class="section" id="contact"><h2>Let’s connect</h2><p>I’m interested in software development internships and entry-level software engineering opportunities after graduation.</p><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/ashwani-yadavdsa/">Connect on LinkedIn ↗</a></div></section>
+</main>
+<footer class="footer"><div class="wrap"><p>Ashwani Kumar Yadav · ABES Engineering College</p><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
